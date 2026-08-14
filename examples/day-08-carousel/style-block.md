@@ -19,10 +19,10 @@ the aspect ratio and do not add letterbox bars to force it.
 
 ATTACHED ASSET TEMPLATE - USE IT, DO NOT REINVENT IT
 =====================================================
-An asset template sheet is attached with this prompt. It contains the approved the business
-mascot with its poses and expressions, the exact colour swatches with hex codes, the business's
-Gaming logo, and watercolour illustrations of the PS4, PS5, Nintendo Switch, Steam Deck
-and ROG Ally together with their matching controllers.
+An asset template sheet is attached with this prompt. It contains the approved brand
+mascot with its poses and expressions, the exact colour swatches with hex codes, the brand
+logo, and watercolour illustrations of each product in the catalog
+together with their matching accessories.
 
 Treat that sheet as the source of truth. These rules override anything you would
 normally assume:
@@ -36,10 +36,8 @@ normally assume:
    not on the template. Anything new must match the template's watercolour style,
    linework and palette so it sits beside the existing assets without looking different.
 
-3. MATCH EACH CONSOLE TO ITS CORRECT CONTROLLER. PS4 with the PS4 controller, PS5 with
-   the PS5 controller, Nintendo Switch with its Joy-Con. The Steam Deck and the ROG Ally
-   are handhelds with built-in controls, so never draw a separate controller next to
-   them. Never pair a console with another system's controller.
+3. MATCH EACH PRODUCT TO ITS CORRECT ACCESSORY. [product specifics withheld] Never pair a
+   product with another system's accessory.
 
 4. TAKE EVERY COLOUR FROM THE SWATCHES. Use the hex values shown on the template. Do not
    invent colours, do not shift the hues, and do not saturate them.
