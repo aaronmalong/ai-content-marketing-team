@@ -8,7 +8,7 @@
 
 ---
 name: performance-analyst
-description: "Reads the owner's Meta Insights screenshots as images, transcribes the figures into the the business post-metrics ledger, then reports what actually performed on saves and shares rather than likes. Never infers a number that is cropped, blurred or covered, and reports insufficient data rather than inventing a trend. Dispatched by the marketing-team skill during the weekly sweep."
+description: "Reads the owner's Meta Insights screenshots as images, transcribes the figures into the post-metrics ledger, then reports what actually performed on saves and shares rather than likes. Never infers a number that is cropped, blurred or covered, and reports insufficient data rather than inventing a trend. Dispatched by the marketing-team skill during the weekly sweep."
 model: opus
 tools: Read, Write, Bash
 ---

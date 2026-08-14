@@ -20,7 +20,7 @@ the aspect ratio and do not add letterbox bars to force it.
 ATTACHED ASSET TEMPLATE - USE IT, DO NOT REINVENT IT
 =====================================================
 An asset template sheet is attached with this prompt. It contains the approved the business
-mascot with its poses and expressions, the exact colour swatches with hex codes, the the business
+mascot with its poses and expressions, the exact colour swatches with hex codes, the business's
 Gaming logo, and watercolour illustrations of the PS4, PS5, Nintendo Switch, Steam Deck
 and ROG Ally together with their matching controllers.
 
@@ -92,11 +92,11 @@ shadow effects, no 3D rendering, no glossy plastic finish, no heavy uniform blac
 outlines, no anime style, no photorealism, no neon or harsh saturated colour. No
 cyberpunk, no neon grids, no floating hexagons, no circuit patterns, no stock-photo
 gamers. No invented logos, badges or watermarks of any kind. The only brand mark on the
-poster is the the brand logo copied from the attached template.
+poster is the brand logo copied from the attached template.
 
 CANVAS RULES
   - 1080 x 1080, a perfect square, 1:1 aspect ratio.
-  - The top-left corner, about 180 x 180 px, belongs to the the brand logo copied from
+  - The top-left corner, about 180 x 180 px, belongs to the brand logo copied from
     the attached template. Nothing else goes in that corner.
   - NO FOOTER BANNER on this series. Do not reserve a strip at the bottom and do not
     leave an odd empty band there. Compose the full square edge to edge.
@@ -105,7 +105,7 @@ CANVAS RULES
     the page.
 
 LOGO PLACEMENT - COPY IT FROM THE TEMPLATE, DO NOT REDRAW IT
-The the brand logo is on the attached asset template. Place it in the TOP-LEFT CORNER of
+The brand logo is on the attached asset template. Place it in the TOP-LEFT CORNER of
 the square, taken directly from that template.
 
   - Reproduce it EXACTLY as it appears on the template. Same shape, same proportions,
@@ -127,7 +127,7 @@ the square, taken directly from that template.
   - Do not invent any other logo, badge, watermark or brand mark anywhere on the poster.
 
 MASCOT
-If the the brand mascot reference image is attached, place him as described in each
+If the brand mascot reference image is attached, place him as described in each
 prompt below, painted in the same watercolour style, keeping his exact design, clothing
 and proportions from the reference. One mascot only, never two, and never in the top-left
 corner. If no mascot image is attached, simply leave him out and keep the layout.

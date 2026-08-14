@@ -8,7 +8,7 @@
 
 ---
 name: marketing-team
-description: "Runs the the business marketing team: a weekly sweep that harvests real audience signal from YouTube, TikTok and search, judges which questions people are genuinely stuck on, shapes them into calendar-ready post ideas, attacks those ideas adversarially, and hands the owner one approval. Use whenever the owner wants content ideas for the calendar, says 'run the sweep', 'plan next week', 'what should I post', 'find me ideas', or a week of the content calendar needs filling. Chains five subagents and hands approved ideas to post-package. Never invents a price or a metric."
+description: "Runs the marketing team: a weekly sweep that harvests real audience signal from YouTube, TikTok and search, judges which questions people are genuinely stuck on, shapes them into calendar-ready post ideas, attacks those ideas adversarially, and hands the owner one approval. Use whenever the owner wants content ideas for the calendar, says 'run the sweep', 'plan next week', 'what should I post', 'find me ideas', or a week of the content calendar needs filling. Chains five subagents and hands approved ideas to post-package. Never invents a price or a metric."
 ---
 
 # the business Marketing Team

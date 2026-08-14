@@ -76,7 +76,7 @@ approach", but the actual framing, in a sentence. These reliably differentiate f
 
 - **The seller's view** rather than the reviewer's. What comes back broken, what does not.
 - **The second hand view** rather than the new one. Most reviews assume a boxed unit.
-- **The the local market price view** rather than USD. What it actually costs and holds here.
+- **The local market price view** rather than USD. What it actually costs and holds here.
 - **What breaks after a year**, which reviews written at launch cannot cover.
 - **The honest negative**, where the popular advice is wrong and the owner will say so.
 

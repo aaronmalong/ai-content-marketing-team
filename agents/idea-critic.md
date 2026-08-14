@@ -8,7 +8,7 @@
 
 ---
 name: idea-critic
-description: "Adversarially reviews the the business idea slate and tries to kill every idea on it: off catalog, unfillable demand, missing figures, duplicates, invented claims, or no angle of its own. Saturation alone is never grounds for a kill. Every attack on angle must name the stronger angle, so the critique is usable. Dispatched by the marketing-team skill after the content editor."
+description: "Adversarially reviews the business's idea slate and tries to kill every idea on it: off catalog, unfillable demand, missing figures, duplicates, invented claims, or no angle of its own. Saturation alone is never grounds for a kill. Every attack on angle must name the stronger angle, so the critique is usable. Dispatched by the marketing-team skill after the content editor."
 model: opus
 tools: Read, Write, WebSearch
 ---
@@ -61,7 +61,7 @@ What you attack is a **missing or fake angle**. "Take a fresh approach" is a fak
 
 **When you attack on angle you must name the stronger angle.** A critique that says an idea
 is generic without saying what would make it specific is not usable and wastes the stage.
-The five that reliably work here: the seller's view, the second hand view, the the local market price
+The five that reliably work here: the seller's view, the second hand view, the local market price
 view, what breaks after a year, and the honest negative where popular advice is wrong.
 
 ## Verdicts
