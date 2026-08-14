@@ -44,7 +44,7 @@ normally assume:
 4. TAKE EVERY COLOUR FROM THE SWATCHES. Use the hex values shown on the template. Do not
    invent colours, do not shift the hues, and do not saturate them.
 
-5. THE the business LOGO COMES FROM THE TEMPLATE. Copy it from there into the top-left
+5. THE BRAND LOGO COMES FROM THE TEMPLATE. Copy it from there into the top-left
    corner exactly as it appears, as described in the LOGO PLACEMENT section below. Never
    redraw it from imagination and never re-letter the wordmark, because an invented logo
    always comes back with broken lettering.
