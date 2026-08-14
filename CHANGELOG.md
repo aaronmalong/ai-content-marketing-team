@@ -46,8 +46,8 @@ Initial build. Five agents plus an orchestrator skill, the first subagents in th
 
 ### Added
 
-- `trend-scout` (Sonnet), `market-analyst`, `content-editor`, `idea-critic` and
-  `performance-analyst` (all Opus), plus the orchestrator skill that chains them.
+- `trend-scout` (harvest tier), `market-analyst`, `content-editor`, `idea-critic` and
+  `performance-analyst` (all the reasoning tier), plus the orchestrator skill that chains them.
 - The four-part **human test** as the filter that decides what gets made.
 - An **evidence folder per run**, so any calendar entry can be traced back to the question that
   justified it.

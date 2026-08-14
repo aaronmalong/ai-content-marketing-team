@@ -1,6 +1,6 @@
 # `market-analyst`
 
-**Model:** Opus
+**Tier:** reasoning
 **Job:** Decide which questions deserve a post, and what angle differentiates them.
 
 ## What it does

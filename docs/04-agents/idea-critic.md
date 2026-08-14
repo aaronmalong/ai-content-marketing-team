@@ -1,6 +1,6 @@
 # `idea-critic`
 
-**Model:** Opus
+**Tier:** reasoning
 **Job:** Try to kill every idea on the slate.
 
 ## What it does

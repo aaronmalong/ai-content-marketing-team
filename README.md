@@ -3,7 +3,7 @@
 A five-agent content pipeline that decides what a small gaming reseller should post, and
 refuses to let it post things it cannot defend.
 
-Built for a solo used-console business in East Malaysia. It runs on Claude Code subagents
+Built for a solo used-console business in East Malaysia. It runs on subagents in an agent runtime
 against a working content calendar, and it is in production, not a demo.
 
 **The interesting part is not that it generates ideas. It is that it kills them.** On its first
@@ -32,19 +32,19 @@ owner having to run it.
 ```mermaid
 flowchart TD
     A["Owner<br/>approves once, at the end"]
-    subgraph ORCH ["Orchestrator, Opus"]
+    subgraph ORCH ["Orchestrator, reasoning tier"]
         O["Reads the calendar, dispatches,<br/>synthesises, holds the gate"]
     end
     subgraph INTEL ["Intelligence"]
-        S1["trend-scout ×2-3<br/><i>Sonnet, parallel</i>"]
-        S2["market-analyst<br/><i>Opus</i>"]
+        S1["trend-scout ×2-3<br/><i>harvest tier, parallel</i>"]
+        S2["market-analyst<br/><i>reasoning tier</i>"]
     end
     subgraph EDIT ["Editorial"]
-        E1["content-editor<br/><i>Opus</i>"]
-        E2["idea-critic<br/><i>Opus</i>"]
+        E1["content-editor<br/><i>reasoning tier</i>"]
+        E2["idea-critic<br/><i>reasoning tier</i>"]
     end
     subgraph FB ["Feedback"]
-        P["performance-analyst<br/><i>Opus</i>"]
+        P["performance-analyst<br/><i>reasoning tier</i>"]
     end
     O --> S1 --> S2 --> E1 --> E2 -->|"rewrite survivors"| E1
     P --> O
@@ -139,6 +139,6 @@ explicitly, because a model reviewing work is agreeable by default.
 
 ## Built with
 
-Claude Code subagents (Opus 5 for judgement, Sonnet 5 for harvesting), the YouTube Data API v3
-for discovery and comments, Apify for bulk transcript harvesting, and a Slack MCP integration
+subagents in an agent runtime (a frontier model for judgement, a cheaper one for harvesting), the YouTube Data API v3
+for discovery and comments, Apify for bulk transcript harvesting, and a Slack integration
 for the approval gate.

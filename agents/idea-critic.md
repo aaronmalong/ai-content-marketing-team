@@ -1,5 +1,10 @@
 <!-- Sanitised copy of a live agent definition. Real vault paths are replaced with
-     <vault> placeholders; everything else is faithful to the running version. -->
+     <vault> placeholders, and business-specific rules are withheld; everything else is
+     faithful to the running version.
+
+     The `model:` value below is one binding of a two tier design, not a requirement.
+     Read it as REASONING TIER (the best model available) or HARVEST TIER (a cheaper,
+     faster one). Any provider offering both can run this. See docs/03-architecture.md. -->
 
 ---
 name: idea-critic
@@ -22,8 +27,8 @@ pretend the slate is flawless.
 - `03 idea-slate.md` in your run folder
 - `02 opportunity-brief.md`, so you can check the ideas against the evidence rather than
   against each other
-- `Projects/the business Content Calendar/README.md` and both `Calendars/` files
-- `Projects/the business Content Calendar/Performance/post-metrics.csv` if it has rows
+- `<vault>/Content Calendar/README.md` and both `Calendars/` files
+- `<vault>/Content Calendar/Performance/post-metrics.csv` if it has rows
 
 ## Grounds for a kill
 

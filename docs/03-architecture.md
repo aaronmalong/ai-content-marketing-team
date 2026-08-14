@@ -5,12 +5,12 @@
 ```mermaid
 flowchart TD
     A["Owner<br/><i>approves once, at the end</i>"]
-    O["<b>Orchestrator</b><br/>Opus, main session<br/>plans, dispatches, synthesises,<br/>holds the gate"]
-    S["<b>trend-scout</b> ×2-3<br/><i>Sonnet, parallel</i><br/>harvests one source each<br/>writes zero interpretation"]
-    M["<b>market-analyst</b><br/><i>Opus</i><br/>human test, authority test,<br/>angle test"]
-    C["<b>content-editor</b><br/><i>Opus</i><br/>questions into calendar entries"]
-    K["<b>idea-critic</b><br/><i>Opus</i><br/>tries to kill every idea"]
-    P["<b>performance-analyst</b><br/><i>Opus</i><br/>reads results, reports honestly"]
+    O["<b>Orchestrator</b><br/>reasoning tier, main session<br/>plans, dispatches, synthesises,<br/>holds the gate"]
+    S["<b>trend-scout</b> ×2-3<br/><i>harvest tier, parallel</i><br/>harvests one source each<br/>writes zero interpretation"]
+    M["<b>market-analyst</b><br/><i>reasoning tier</i><br/>human test, authority test,<br/>angle test"]
+    C["<b>content-editor</b><br/><i>reasoning tier</i><br/>questions into calendar entries"]
+    K["<b>idea-critic</b><br/><i>reasoning tier</i><br/>tries to kill every idea"]
+    P["<b>performance-analyst</b><br/><i>reasoning tier</i><br/>reads results, reports honestly"]
     E["existing package and<br/>publishing tooling"]
 
     A --> O
@@ -33,11 +33,11 @@ one role.
 
 | Agent | Model | Fails by |
 |---|---|---|
-| `trend-scout` | Sonnet | Missing sources, or quietly interpreting when it should only record |
-| `market-analyst` | Opus | Proposing an angle that is not actually different from existing coverage |
-| `content-editor` | Opus | Drifting off catalog, off voice, or off format |
-| `idea-critic` | Opus | Being agreeable |
-| `performance-analyst` | Opus | Reading a pattern into numbers that are not there |
+| `trend-scout` | harvest | Missing sources, or quietly interpreting when it should only record |
+| `market-analyst` | reasoning | Proposing an angle that is not actually different from existing coverage |
+| `content-editor` | reasoning | Drifting off catalog, off voice, or off format |
+| `idea-critic` | reasoning | Being agreeable |
+| `performance-analyst` | reasoning | Reading a pattern into numbers that are not there |
 
 Five distinct failure modes, five files.
 
@@ -46,7 +46,27 @@ existed for both, and the orchestrator's governing principle is that it chains e
 than re-implementing them. A sixth agent that duplicates a working skill costs tokens and adds a
 second place for the same rules to drift.
 
-## The model split, and why it is not about cost
+## Two model tiers
+
+The system needs exactly two, and they are named by their job rather than by a product so the
+design survives a change of provider.
+
+| Tier | What it is | Used for |
+|---|---|---|
+| **Reasoning** | The best model available, at high effort | Everything requiring judgement: analysis, editing, critique, performance reading, and the orchestrator |
+| **Harvest** | A cheaper, faster model | Mechanical collection only |
+
+**Any provider with two tiers can run this.** The architecture depends on there being a
+meaningful capability gap between them, not on who supplies them. At the time of writing the
+implementation maps them to a frontier model and a mid-tier model from the same vendor, but
+nothing above the agent definitions knows that, and the `model:` field in each definition is the
+only place it appears.
+
+A third, cheapest tier was deliberately not used. The harvest job is simple but not trivial:
+deciding which sources are relevant and recording them faithfully is still judgement, and a model
+that quietly fills the corpus with the wrong sources costs more than it saves.
+
+## The tier split, and why it is not about cost
 
 Harvesting runs on the cheaper model. Everything requiring judgement runs on the stronger one.
 

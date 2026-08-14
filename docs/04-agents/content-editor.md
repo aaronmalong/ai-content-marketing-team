@@ -1,6 +1,6 @@
 # `content-editor`
 
-**Model:** Opus
+**Tier:** reasoning
 **Job:** Turn opportunities into calendar entries, and enforce the house rules.
 
 ## What it does

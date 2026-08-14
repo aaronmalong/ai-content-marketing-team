@@ -1,6 +1,6 @@
 # `trend-scout`
 
-**Model:** Sonnet
+**Tier:** harvest
 **Job:** Harvest raw signal from one source. Write no interpretation.
 
 ## What it does

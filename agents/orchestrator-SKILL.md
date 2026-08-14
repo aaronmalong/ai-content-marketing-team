@@ -1,5 +1,10 @@
 <!-- Sanitised copy of a live agent definition. Real vault paths are replaced with
-     <vault> placeholders; everything else is faithful to the running version. -->
+     <vault> placeholders, and business-specific rules are withheld; everything else is
+     faithful to the running version.
+
+     The `model:` value below is one binding of a two tier design, not a requirement.
+     Read it as REASONING TIER (the best model available) or HARVEST TIER (a cheaper,
+     faster one). Any provider offering both can run this. See docs/03-architecture.md. -->
 
 ---
 name: marketing-team
@@ -22,21 +27,21 @@ you, you synthesise, and one message reaches him.
 ```
                     ONE weekly sweep, on demand, ~30-40 min
                                  │
-   [1] HARVEST      trend-scout x2-3 IN PARALLEL, one per source   (Sonnet)
+   [1] HARVEST      trend-scout x2-3 IN PARALLEL, one per source   (harvest tier)
                     → 01 signals-youtube.md / -tiktok.md / -search.md
                                  │
-   [2] ANALYSE      market-analyst: human test, authority test,     (Opus)
+   [2] ANALYSE      market-analyst: human test, authority test,     (reasoning tier)
                     angle test, ranked                → 02 opportunity-brief.md
                                  │
-   [3] SHAPE        content-editor: questions into calendar         (Opus)
+   [3] SHAPE        content-editor: questions into calendar         (reasoning tier)
                     entries, format chosen            → 03 idea-slate.md
                                  │
-   [4] ATTACK       idea-critic: tries to kill every idea           (Opus)
+   [4] ATTACK       idea-critic: tries to kill every idea           (reasoning tier)
                                                       → 04 critique.md
                                  │
    [5] REVISE       content-editor rewrites survivors  → 03 idea-slate.md (rev 2)
                                  │
-   [6] FEEDBACK     performance-analyst: new screenshots            (Opus)
+   [6] FEEDBACK     performance-analyst: new screenshots            (reasoning tier)
                     → post-metrics.csv + 05 performance.md
                                  │
    ══ THE GATE ══   ONE message to the owner. Nothing is written to the
@@ -170,7 +175,7 @@ Only these. Everything else is your call.
 ## Run folder
 
 ```
-Projects/the business Content Calendar/Intelligence/YYYY-MM-DD Week N/
+<vault>/Content Calendar/Intelligence/YYYY-MM-DD Week N/
 ├── 00 run-manifest.md
 ├── 01 signals-youtube.md
 ├── 01 signals-tiktok.md
@@ -217,7 +222,7 @@ carousels follow `Inbox/the business Carousel Playbook - Learned From Day 8.md`.
 
 ## Token discipline
 
-- Scouts are Sonnet. Everything needing judgement is Opus.
+- Scouts are the harvest tier. Everything needing judgement is the reasoning tier.
 - Parallel dispatch for the scouts, sequential after that, since each stage reads the last.
 - The scouts' files are the evidence. Downstream agents read files, they do not re-search.
 - Skip stage 6 when there are no new screenshots.

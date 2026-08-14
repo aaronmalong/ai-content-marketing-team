@@ -1,6 +1,6 @@
 # `performance-analyst`
 
-**Model:** Opus
+**Tier:** reasoning
 **Job:** Read results honestly, or say there are none.
 
 ## What it does

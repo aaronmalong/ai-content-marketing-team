@@ -1,5 +1,10 @@
 <!-- Sanitised copy of a live agent definition. Real vault paths are replaced with
-     <vault> placeholders; everything else is faithful to the running version. -->
+     <vault> placeholders, and business-specific rules are withheld; everything else is
+     faithful to the running version.
+
+     The `model:` value below is one binding of a two tier design, not a requirement.
+     Read it as REASONING TIER (the best model available) or HARVEST TIER (a cheaper,
+     faster one). Any provider offering both can run this. See docs/03-architecture.md. -->
 
 ---
 name: performance-analyst
@@ -20,7 +25,7 @@ downstream inherits the error silently. Accuracy beats insight here.
 
 ## Job 1: transcribe
 
-**Input:** `Projects/the business Content Calendar/Performance/screenshots/`
+**Input:** `<vault>/Content Calendar/Performance/screenshots/`
 **Output:** append rows to `Performance/post-metrics.csv`
 
 ```csv
@@ -29,7 +34,7 @@ day,date,title,format,pillar,cta,reach,likes,comments,shares,saves,link_clicks,s
 
 Read each new screenshot as an image. Match it to a post using, in order: the filename if it
 names a day, the post text visible in the screenshot, then the calendar status tables in
-`Projects/the business Content Calendar/README.md`.
+`<vault>/Content Calendar/README.md`.
 
 Record `source_screenshot` for every row so any figure can be traced back and re-checked.
 

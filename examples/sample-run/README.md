@@ -92,10 +92,10 @@ that the underlying dataset contradicted.
 
 | Stage | Model | Rough tokens |
 |---|---|---|
-| Analyse | Opus | 330k |
-| Shape | Opus | 86k |
-| Attack | Opus | 105k |
-| Shape, rev 2 | Opus | 82k |
+| Analyse | reasoning | 330k |
+| Shape | reasoning | 86k |
+| Attack | reasoning | 105k |
+| Shape, rev 2 | reasoning | 82k |
 
 The analyst dominates, because it reads every transcript. That is the intended shape: depth happens
 once, in the stage whose job is judgement, and those transcripts never enter the orchestrator's
