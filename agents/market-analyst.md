@@ -57,7 +57,7 @@ question somebody typed over one you composed.** Quote it.
 
 **Can the owner answer this better than a reviewer can?** He handles the units. He sees what
 comes back broken, what resells, what holds price locally. If a question is answered equally
-well by any YouTube channel, it is not a the business post, however popular it is.
+well by any YouTube channel, it is not a post for this business, however popular it is.
 
 ### 3. The angle test
 
