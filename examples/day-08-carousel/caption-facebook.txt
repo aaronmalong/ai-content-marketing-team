@@ -1,0 +1,13 @@
+Old DS4 drifting? Don't buy a new one yet.
+
+The whole guide is in the pictures. Just swipe.
+
+Takes about five minutes, costs nothing, and you never open the controller.
+
+Tool: https://dualshock-tools.github.io/
+Careful with this one. The first result on Google is a copycat site that sells it as a
+drift cure. The link above is the real open source one.
+
+Old drifting pads only. Don't do this to a controller that still works fine.
+
+[hashtag block removed: it names the business and its town]
